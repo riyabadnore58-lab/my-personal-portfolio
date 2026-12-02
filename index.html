@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Computer Engineering Student | Personal Portfolio</title>
+
+    <meta name="description" content="Explore the personal portfolio of a computer engineering student, featuring skills, projects, and an interest in technology.">
+
+    <meta name="theme-color" content="#FAF8FF">
+
+    <style>
+        body {
+            background-color: #FAF8FF;
+            color: #4B3869;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+        }
+
+        .hero {
+            padding: 50px 20px;
+            margin: 30px 20px;
+        }
+
+        .hero-button {
+            display: inline-block;
+            background-color: #C4A7F2;
+            color: #4B3869;
+            padding: 14px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .hero-button:hover {
+            background-color: #7652A8;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-top: 60px;
+        }
+
+        h2 {
+            color: #7652A8;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        nav {
+            background-color: #C4A7F2;
+            padding: 18px;
+            border-radius: 20px;
+            margin: 20px;
+        }
+
+        nav a {
+            color: #4B3869;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #7652A8;
+            outline-offset: 4px;
+        }
+
+        section {
+            background-color: #EDE2FF;
+            padding: 25px;
+            margin: 25px auto;
+            border-radius: 20px;
+            max-width: 700px;
+            box-shadow: 0 8px 20px rgba(118, 82, 168, 0.25);
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            h1 {
+                font-size: 30px;
+            }
+
+            section {
+                margin: 15px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <div class="hero">
+            <h1 id="home">Welcome to My World ✨</h1>
+            <p>A little space where creativity meets technology.</p>
+            <a href="#projects" class="hero-button">
+                Explore My Projects ✨
+            </a>
+        </div>
+
+        <section aria-labelledby="about">
+            <h2 id="about">About Me</h2>
+            <p>
+                I'm a computer engineering student who loves
+                learning new things and exploring technology.
+            </p>
+        </section>
+
+        <section aria-labelledby="skills">
+            <h2 id="skills">My Skills</h2>
+            <p>C | C++ | Python | HTML | CSS</p>
+        </section>
+
+        <section aria-labelledby="projects">
+            <h2 id="projects">My Projects</h2>
+            <p>More exciting projects coming soon!</p>
+        </section>
+
+        <section aria-labelledby="contact">
+            <h2 id="contact">Contact Me</h2>
+            <p>Let's connect and create something amazing!</p>
+        </section>
+    </main>
+
+</body>
+</html>
